@@ -23,6 +23,19 @@
   "isAiAssisted": "True",
   "artifacts": [
     {
+      "fileName": "MS17Poacher_1.1.3.zip",
+      "version": "1.1.3",
+      "category": "release",
+      "type": "addon",
+      "gameVersion": "0.35.4",
+      "downloadUrl": "https://github.com/bingusbelovd/ms17poacher/releases/download/1.1.3/MS17Poacher_1.1.3.zip",
+      "hash": "sha256:82fbb71f777dc6dc5082baadd97763596f10b96b72c90bbe9d2e4a606144435e",
+      "extends": {
+        "id": "com.nikkorap.blueprinter",
+        "version": "2.2.1"
+      }
+    },
+    {
       "fileName": "MS17Poacher_1.1.2.zip",
       "version": "1.1.2",
       "category": "release",
@@ -49,5 +62,5 @@
       }
     }
   ],
-  "downloadCount": 875
+  "downloadCount": 1032
 }
